@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Array</h2>
+    <div id="studentInfo"></div>
+    <div id="hobbiesList"></div>
+    <script>
+        const student = { name: "Krisha Patel", age: 19, course: "Computer Science" };
+        const hobbies = ["Dancing", "Coding", "Travelling", "Reading"];
+
+        document.getElementById("studentInfo").innerHTML="Name: " + student.name + ", Age: " + student.age + ", Course: " + student.course;
+
+        document.getElementById("hobbiesList").innerHTML="Hobbies: " + hobbies.join(", ") + "<br>";
+             const removedHobby = hobbies.pop();
+
+                document.getElementById("hobbiesList").innerHTML +=
+                "After removing the last hobby (" + removedHobby + "): " + hobbies.join(", ");
+            </script>
+    </body>
+    
+    </html>
